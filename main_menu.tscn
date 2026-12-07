@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dxfeywupmf3qv"]
 
 [ext_resource type="Script" uid="uid://20fxnfedunui" path="res://main_menu.gd" id="1_7vrkn"]
+[ext_resource type="Theme" uid="uid://b83p58drim42t" path="res://my_theme.tres" id="1_fu7sn"]
 [ext_resource type="Texture2D" uid="uid://dlfgkpkn01wgd" path="res://icon.svg" id="2_fu7sn"]
 
 [node name="Control" type="Control" unique_id=503771803]
@@ -10,6 +11,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+theme = ExtResource("1_fu7sn")
 script = ExtResource("1_7vrkn")
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=969489929]
@@ -31,6 +33,7 @@ grow_vertical = 2
 
 [node name="PanelContainer" type="PanelContainer" parent="CenterContainer" unique_id=453278517]
 layout_mode = 2
+offset_transform_enabled = true
 
 [node name="MarginContainer" type="MarginContainer" parent="CenterContainer/PanelContainer" unique_id=916043814]
 layout_mode = 2
@@ -42,6 +45,11 @@ theme_override_constants/margin_bottom = 25
 [node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/PanelContainer/MarginContainer" unique_id=1973276481]
 layout_mode = 2
 
+[node name="Label" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=201753150]
+layout_mode = 2
+text = "GAME TITLE"
+horizontal_alignment = 1
+
 [node name="BtnPlay" type="Button" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1149559172]
 layout_mode = 2
 text = "PLAY"
@@ -49,6 +57,10 @@ text = "PLAY"
 [node name="BtnQuit" type="Button" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=722332588]
 layout_mode = 2
 text = "QUIT"
+
+[node name="Label2" type="Label" parent="CenterContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1081269385]
+layout_mode = 2
+text = "Created By GCC"
 
 [connection signal="pressed" from="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/BtnPlay" to="." method="_on_btn_play_pressed"]
 [connection signal="pressed" from="CenterContainer/PanelContainer/MarginContainer/VBoxContainer/BtnQuit" to="." method="_on_btn_quit_pressed"]

@@ -24,6 +24,10 @@ SignalBus="*uid://c2id6m53t3aut"
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
+[gui]
+
+theme/custom="uid://b83p58drim42t"
+
 [input]
 
 jump={

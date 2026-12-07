@@ -1,0 +1,37 @@
+[gd_resource type="Theme" format=3 uid="uid://b83p58drim42t"]
+
+[ext_resource type="StyleBox" uid="uid://tddbasinpwah" path="res://button_normal.tres" id="1_pvayc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jix8l"]
+bg_color = Color(0.16589046, 0.6512439, 0.85238296, 1)
+border_width_bottom = 5
+border_color = Color(0.16470589, 0.39607844, 0.8509804, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_glbon"]
+bg_color = Color(0.16470589, 0.39607844, 0.8509804, 1)
+border_color = Color(0.16470589, 0.39607844, 0.8509804, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7vrkn"]
+bg_color = Color(0.8460473, 0.5071521, 0.14893514, 1)
+corner_radius_top_left = 25
+corner_radius_top_right = 25
+corner_radius_bottom_right = 25
+corner_radius_bottom_left = 25
+
+[resource]
+Button/font_sizes/font_size = 30
+Button/styles/hover = SubResource("StyleBoxFlat_jix8l")
+Button/styles/normal = ExtResource("1_pvayc")
+Button/styles/pressed = SubResource("StyleBoxFlat_glbon")
+Label/colors/font_shadow_color = Color(0, 0, 0, 1)
+Label/constants/outline_size = 10
+Label/font_sizes/font_size = 40
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_7vrkn")
